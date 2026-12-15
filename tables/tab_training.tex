@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{Training allocation (E4): ratio of the shot-induced error $D$ of uniform allocation to that of each rule (above 1: the rule is better), geometric mean over six data sets and ten splits, with exact inference kernels. $\kappa$: median ratio of the shot-induced ridge to the chosen one, \cref{eq:kappa}. $^{\ast}$: Wilcoxon signed-rank $p<0.05$ against uniform allocation.}\label{tab:training}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+Ridge & $\bar M$ & $\kappa$ & landmark $\times3$ & block, two-stage & entry, two-stage & entry, oracle\\\midrule
+small ridge & 4 & 1562 & 0.99 & 1.01 & 1.07$^{\ast}$ & 0.99 \\
+ & 16 & 390 & 0.99 & 1.03 & 1.06$^{\ast}$ & 0.95 \\
+ & 64 & 98 & 0.99 & 0.98 & 1.10$^{\ast}$ & 0.97 \\
+ & 256 & 24 & 0.90$^{\ast}$ & 0.96 & 1.06$^{\ast}$ & 1.10$^{\ast}$ \\
+\midrule
+shot-aware ridge & 4 & 17 & 0.95 & 1.01 & 1.11$^{\ast}$ & 1.19$^{\ast}$ \\
+ & 16 & 4.2 & 1.00 & 1.06 & 1.15$^{\ast}$ & 1.40$^{\ast}$ \\
+ & 64 & 1 & 0.91 & 0.92 & 1.14$^{\ast}$ & 1.40$^{\ast}$ \\
+ & 256 & 0.26 & 0.84$^{\ast}$ & 0.94 & 1.21$^{\ast}$ & 1.53$^{\ast}$ \\
+\bottomrule\end{tabular}
+\end{table}

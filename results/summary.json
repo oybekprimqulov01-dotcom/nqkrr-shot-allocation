@@ -1,0 +1,243 @@
+{
+ "e1_gain_2stage_range": [
+  1.67,
+  1.77,
+  1.51,
+  1.66,
+  1.63,
+  1.54
+ ],
+ "e1_gain_oracle_range": [
+  1.74,
+  1.86,
+  1.57,
+  1.68,
+  1.64,
+  1.61
+ ],
+ "e1_gain_pred": [
+  1.72,
+  1.86,
+  1.56,
+  1.68,
+  1.68,
+  1.59
+ ],
+ "e1_runs_2stage_better": 240,
+ "e1_runs": 240,
+ "e1_wilcoxon_p": 4.015256434384509e-41,
+ "e1_gain_overall": 1.63,
+ "e1_lam_values": [
+  1.0
+ ],
+ "e1_mse16_rel": 1.161,
+ "e2_test_ratio_range": [
+  0.98,
+  1.022
+ ],
+ "e2_small_kappa_n": 32,
+ "e2_small_kappa_ratio": [
+  0.95,
+  1.18
+ ],
+ "e2_big_kappa_n": 28,
+ "e2_big_kappa_ratio": [
+  0.07,
+  3.07
+ ],
+ "e2_kappa_max_small": 0.095,
+ "e2_inf_over_train": [
+  2.6,
+  12.0,
+  39.3
+ ],
+ "e2_inf_over_train_by_lam": {
+  "0.1": 8.3,
+  "1.0": 10.5,
+  "10.0": 20.0
+ },
+ "e3_ratio_sel_16": 2.6,
+ "e3_ratio_comb_16": 3.08,
+ "e3_wins_sel_16": 60,
+ "e3_p_sel_16": 1.6295557943119345e-11,
+ "e3_ratio_sel_64": 1.51,
+ "e3_ratio_comb_64": 1.59,
+ "e3_wins_sel_64": 60,
+ "e3_p_sel_64": 1.6295557943119345e-11,
+ "e3_ratio_sel_256": 1.07,
+ "e3_ratio_comb_256": 1.13,
+ "e3_wins_sel_256": 52,
+ "e3_p_sel_256": 1.5556908454860005e-07,
+ "e3_ratio_sel_1024": 1.02,
+ "e3_ratio_comb_1024": 1.02,
+ "e3_wins_sel_1024": 30,
+ "e3_p_sel_1024": 0.058019264377817695,
+ "e3_ratio_comb_16_by_ds": {
+  "airfoil": 3.5,
+  "ccpp": 4.43,
+  "concrete": 3.75,
+  "energy": 2.66,
+  "nuclear": 2.86,
+  "wine": 1.92
+ },
+ "e3_lams": {
+  "noise-free": [
+   0.01,
+   0.1
+  ],
+  "shot-aware": [
+   0.01,
+   0.1,
+   1.0
+  ]
+ },
+ "e3_alpha_l1_mte64": {
+  "noise-free": 63.6,
+  "shot-aware": 22.5
+ },
+ "e3_lam_noise_free_share_at_001": 0.87,
+ "e4_rho_star": [
+  1.02,
+  1.62
+ ],
+ "e4_gain_block_pred_max": 1.028,
+ "e4_gain_entry_pred": [
+  1.32,
+  2.12
+ ],
+ "e4_lams": [
+  0.01,
+  0.1
+ ],
+ "e4_datasets": [
+  "airfoil",
+  "ccpp",
+  "concrete",
+  "energy",
+  "nuclear",
+  "wine"
+ ],
+ "e4_m4": {
+  "landmark x3": 0.993,
+  "block-oracle": 1.025,
+  "block-2stage": 1.01,
+  "entry-oracle": 0.994,
+  "entry-2stage": 1.069
+ },
+ "e4_m4_kappa": 1561.927,
+ "e4_m16": {
+  "landmark x3": 0.99,
+  "block-oracle": 1.014,
+  "block-2stage": 1.026,
+  "entry-oracle": 0.947,
+  "entry-2stage": 1.064
+ },
+ "e4_m16_kappa": 390.482,
+ "e4_m64": {
+  "landmark x3": 0.987,
+  "block-oracle": 0.981,
+  "block-2stage": 0.976,
+  "entry-oracle": 0.966,
+  "entry-2stage": 1.098
+ },
+ "e4_m64_kappa": 97.62,
+ "e4_m256": {
+  "landmark x3": 0.898,
+  "block-oracle": 0.958,
+  "block-2stage": 0.957,
+  "entry-oracle": 1.095,
+  "entry-2stage": 1.064
+ },
+ "e4_m256_kappa": 24.405,
+ "e4b_rho_star": [
+  1.26,
+  2.06
+ ],
+ "e4b_gain_block_pred_max": 1.074,
+ "e4b_gain_entry_pred": [
+  1.37,
+  1.84
+ ],
+ "e4b_lams": [
+  1.0
+ ],
+ "e4b_datasets": [
+  "airfoil",
+  "ccpp",
+  "concrete",
+  "energy",
+  "nuclear",
+  "wine"
+ ],
+ "e4b_m4": {
+  "landmark x3": 0.952,
+  "block-oracle": 1.017,
+  "block-2stage": 1.015,
+  "entry-oracle": 1.194,
+  "entry-2stage": 1.113
+ },
+ "e4b_m4_kappa": 16.623,
+ "e4b_m16": {
+  "landmark x3": 1.0,
+  "block-oracle": 1.08,
+  "block-2stage": 1.062,
+  "entry-oracle": 1.4,
+  "entry-2stage": 1.148
+ },
+ "e4b_m16_kappa": 4.156,
+ "e4b_m64": {
+  "landmark x3": 0.911,
+  "block-oracle": 0.921,
+  "block-2stage": 0.924,
+  "entry-oracle": 1.399,
+  "entry-2stage": 1.143
+ },
+ "e4b_m64_kappa": 1.039,
+ "e4b_m256": {
+  "landmark x3": 0.844,
+  "block-oracle": 0.989,
+  "block-2stage": 0.942,
+  "entry-oracle": 1.528,
+  "entry-2stage": 1.208
+ },
+ "e4b_m256_kappa": 0.26,
+ "e5_Lstar": {
+  "airfoil": {
+   "256": 16,
+   "1024": 16,
+   "4096": 128,
+   "16384": 128
+  },
+  "ccpp": {
+   "256": 32,
+   "1024": 16,
+   "4096": 32,
+   "16384": 128
+  },
+  "concrete": {
+   "256": 64,
+   "1024": 64,
+   "4096": 128,
+   "16384": 64
+  },
+  "energy": {
+   "256": 32,
+   "1024": 32,
+   "4096": 64,
+   "16384": 128
+  },
+  "nuclear": {
+   "256": 32,
+   "1024": 32,
+   "4096": 128,
+   "16384": 128
+  },
+  "wine": {
+   "256": 16,
+   "1024": 16,
+   "4096": 32,
+   "16384": 128
+  }
+ },
+ "e5_two_stage_vs_uniform": 1.058
+}

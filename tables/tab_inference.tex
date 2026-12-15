@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small
+\caption{Inference allocation (E1). $\|\hat\alpha\|_1$: mean $\ell_1$ norm of the trained coefficients; $g$: delta-method gain of the optimal rule, \cref{eq:gain}; realised gain $D_{\mathrm{uniform}}/D_{\mathrm{two\text{-}stage}}$ at $\bar m$ shots per entry and of the oracle rule (all budgets); test MSE (standardised target) at $\bar m=16$. Geometric means over ten splits; 64 landmarks, training kernels from 256 shots.}\label{tab:inference}
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+& & & \multicolumn{4}{c}{two-stage gain at $\bar m$} & oracle & \multicolumn{2}{c}{MSE at $\bar m=16$}\\
+\cmidrule(lr){4-7}\cmidrule(lr){9-10}
+Data set & $\|\hat\alpha\|_1$ & $g$ & 16 & 64 & 256 & 1024 & gain & uniform & two-stage\\\midrule
+Airfoil & 24.49 & 1.72 & 1.58 & 1.72 & 1.64 & 1.75 & 1.74 & 0.700 & 0.659 \\
+CCPP & 13.82 & 1.86 & 1.81 & 1.77 & 1.76 & 1.75 & 1.86 & 0.145 & 0.119 \\
+Concrete & 28.18 & 1.56 & 1.53 & 1.47 & 1.54 & 1.51 & 1.57 & 0.612 & 0.523 \\
+Energy & 13.67 & 1.68 & 1.76 & 1.48 & 1.69 & 1.71 & 1.68 & 0.143 & 0.116 \\
+Nuclear & 28.63 & 1.68 & 1.66 & 1.49 & 1.64 & 1.72 & 1.64 & 0.587 & 0.474 \\
+Wine & 26.00 & 1.59 & 1.54 & 1.48 & 1.59 & 1.56 & 1.61 & 0.870 & 0.836 \\
+\bottomrule\end{tabular}
+\end{table}

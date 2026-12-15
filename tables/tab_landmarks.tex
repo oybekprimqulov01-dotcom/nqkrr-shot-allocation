@@ -1,0 +1,13 @@
+\begin{table}[t]
+\centering\small
+\caption{Landmarks versus shots (E5): the number of landmarks $L^\ast\in\{8,\dots,128\}$ with the lowest mean test MSE (in brackets) for an inference budget of $b$ shots per prediction, two-stage inference, training kernels from 64 shots, hyperparameters chosen shot-aware for each $(L,b)$; five splits.}\label{tab:landmarks}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Data set & $b=256$ & $b=1024$ & $b=4096$ & $b=16384$\\\midrule
+Airfoil & 16 (0.658) & 16 (0.591) & 128 (0.540) & 128 (0.502) \\
+CCPP & 32 (0.173) & 16 (0.116) & 32 (0.096) & 128 (0.094) \\
+Concrete & 64 (0.673) & 64 (0.512) & 128 (0.394) & 64 (0.366) \\
+Energy & 32 (0.201) & 32 (0.113) & 64 (0.088) & 128 (0.079) \\
+Nuclear & 32 (0.704) & 32 (0.483) & 128 (0.354) & 128 (0.299) \\
+Wine & 16 (0.821) & 16 (0.766) & 32 (0.728) & 128 (0.702) \\
+\bottomrule\end{tabular}
+\end{table}
