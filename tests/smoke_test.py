@@ -34,7 +34,14 @@ def main():
     F = np.array([nqs.sample(Cs, M, rng) @ alpha for _ in range(2000)])
     mc = F.var(0).mean()
     assert abs(mc / pred - 1) < 0.1, (mc, pred)
-    print("smoke test passed: sensitivities match finite differences; inference variance", round(mc, 5), "vs", round(pred, 5))
+    # version 1.1.0 code: noiseless device kernel equals the ideal kernel; second embedding gives unit-norm states
+    import exp_rev
+    Wd, Cd, Csd = exp_rev.provider_device(0.0, 0.0)(Xtr, Xte, lidx, 0.3)
+    assert np.allclose(Cd, C) and np.allclose(Csd, Cs)
+    S = exp_rev.hea_states(Xtr[:5], 0.5)
+    assert np.allclose(np.linalg.norm(S, axis=1), 1.0)
+    print("smoke test passed: sensitivities match finite differences; inference variance", round(mc, 5), "vs", round(pred, 5),
+          "; device and second-embedding kernels consistent")
 
 
 if __name__ == "__main__":

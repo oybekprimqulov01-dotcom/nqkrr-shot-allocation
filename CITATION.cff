@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or these results, please cite this archive and the accompanying article once it is published."
 title: "Shot allocation for Nyström quantum kernel ridge regression (code, data and results)"
-version: 1.0.0
-date-released: 2026-12-15
+version: 1.1.0
+date-released: 2026-12-16
 license: MIT
 repository-code: "https://github.com/oybekprimqulov01-dotcom/nqkrr-shot-allocation"
 authors:

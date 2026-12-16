@@ -1,6 +1,6 @@
 \begin{table}[t]
 \centering\small
-\caption{Shot-aware choice of the regularisation (E3). Mean test MSE over ten splits of the usual choice (noise-free cross-validation, uniform inference; NF) and of the shot-aware choice with two-stage inference (SA), for $\bar m$ shots per inference entry. Training kernels from 256 shots, 64 landmarks.}\label{tab:selection}
+\caption{Shot-aware choice of the regularisation (E3). Upper part: mean test MSE over ten splits of the usual choice (noise-free cross-validation, uniform inference; NF) and of the shot-aware choice with two-stage inference (SA), for $\bar m$ shots per inference entry. Lower part: ratio of the test MSE of NF to that of the shot-aware choice with uniform or two-stage inference, computed per run and averaged geometrically over splits and then data sets, with 95\% two-level bootstrap intervals; it differs slightly from the ratio of the mean errors above. Training kernels from 256 shots, 64 landmarks.}\label{tab:selection}
 \begin{tabular}{@{}lrrrrrrrr@{}}\toprule
 & \multicolumn{2}{c}{$\bar m=16$} & \multicolumn{2}{c}{$\bar m=64$} & \multicolumn{2}{c}{$\bar m=256$} & \multicolumn{2}{c}{$\bar m=1024$}\\
 \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
@@ -11,5 +11,8 @@ Concrete & 1.944 & 0.507 & 0.749 & 0.399 & 0.435 & 0.362 & 0.369 & 0.334 \\
 Energy & 0.322 & 0.120 & 0.136 & 0.087 & 0.089 & 0.081 & 0.077 & 0.075 \\
 Nuclear & 1.400 & 0.487 & 0.530 & 0.331 & 0.310 & 0.270 & 0.249 & 0.243 \\
 Wine & 1.618 & 0.826 & 0.914 & 0.777 & 0.798 & 0.747 & 0.727 & 0.728 \\
+\midrule
+NF / SA, uniform inference & \multicolumn{2}{c}{2.60 (2.17--3.12)} & \multicolumn{2}{c}{1.51 (1.34--1.69)} & \multicolumn{2}{c}{1.07 (1.04--1.10)} & \multicolumn{2}{c}{1.02 (1.00--1.05)} \\
+NF / SA, two-stage inference & \multicolumn{2}{c}{3.08 (2.48--3.81)} & \multicolumn{2}{c}{1.59 (1.39--1.78)} & \multicolumn{2}{c}{1.13 (1.09--1.17)} & \multicolumn{2}{c}{1.02 (1.00--1.06)} \\
 \bottomrule\end{tabular}
 \end{table}

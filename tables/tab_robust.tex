@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\small
+\caption{Second embedding and device noise (E6, E7), CCPP and Wine. Left: inference gain $D_{\mathrm{uniform}}/D_{\mathrm{two\text{-}stage}}$ under the shot-aware choice of the regularisation. Right: test MSE of the noise-free choice with uniform inference divided by that of the shot-aware choice with two-stage inference. Geometric means over ten splits and both data sets. $^{\ast}$: 95\% two-level bootstrap interval excludes 1. Depolarising: $p_2=0.005$ per two-qubit gate; read-out: $\varepsilon=0.02$ per qubit.}\label{tab:robust}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+& \multicolumn{4}{c}{two-stage gain in $D$ at $\bar m$} & \multicolumn{3}{c}{MSE ratio NF\,/\,SA at $\bar m$}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}
+Kernel & 16 & 64 & 256 & 1024 & 16 & 64 & 256\\\midrule
+IQP, noiseless & 1.68$^{\ast}$ & 1.58$^{\ast}$ & 1.51$^{\ast}$ & 1.57$^{\ast}$ & 2.92$^{\ast}$ & 1.49$^{\ast}$ & 1.12$^{\ast}$ \\
+hardware-efficient & 1.57$^{\ast}$ & 1.54$^{\ast}$ & 1.63$^{\ast}$ & 1.63$^{\ast}$ & 2.43$^{\ast}$ & 1.42$^{\ast}$ & 1.11$^{\ast}$ \\
+IQP, depolarising & 1.65$^{\ast}$ & 1.39$^{\ast}$ & 1.51$^{\ast}$ & 1.56$^{\ast}$ & 2.56$^{\ast}$ & 1.40$^{\ast}$ & 1.05$^{\ast}$ \\
+IQP, read-out & 1.64$^{\ast}$ & 1.50$^{\ast}$ & 1.51$^{\ast}$ & 1.55$^{\ast}$ & 2.91$^{\ast}$ & 1.50$^{\ast}$ & 1.12$^{\ast}$ \\
+IQP, both & 1.54$^{\ast}$ & 1.47$^{\ast}$ & 1.66$^{\ast}$ & 1.68$^{\ast}$ & 2.07$^{\ast}$ & 1.31$^{\ast}$ & 1.07$^{\ast}$ \\
+\bottomrule\end{tabular}
+\end{table}

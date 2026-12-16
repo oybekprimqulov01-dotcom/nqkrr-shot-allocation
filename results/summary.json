@@ -109,45 +109,9 @@
   0.01,
   0.1
  ],
- "e4_datasets": [
-  "airfoil",
-  "ccpp",
-  "concrete",
-  "energy",
-  "nuclear",
-  "wine"
- ],
- "e4_m4": {
-  "landmark x3": 0.993,
-  "block-oracle": 1.025,
-  "block-2stage": 1.01,
-  "entry-oracle": 0.994,
-  "entry-2stage": 1.069
- },
  "e4_m4_kappa": 1561.927,
- "e4_m16": {
-  "landmark x3": 0.99,
-  "block-oracle": 1.014,
-  "block-2stage": 1.026,
-  "entry-oracle": 0.947,
-  "entry-2stage": 1.064
- },
  "e4_m16_kappa": 390.482,
- "e4_m64": {
-  "landmark x3": 0.987,
-  "block-oracle": 0.981,
-  "block-2stage": 0.976,
-  "entry-oracle": 0.966,
-  "entry-2stage": 1.098
- },
  "e4_m64_kappa": 97.62,
- "e4_m256": {
-  "landmark x3": 0.898,
-  "block-oracle": 0.958,
-  "block-2stage": 0.957,
-  "entry-oracle": 1.095,
-  "entry-2stage": 1.064
- },
  "e4_m256_kappa": 24.405,
  "e4b_rho_star": [
   1.26,
@@ -161,45 +125,9 @@
  "e4b_lams": [
   1.0
  ],
- "e4b_datasets": [
-  "airfoil",
-  "ccpp",
-  "concrete",
-  "energy",
-  "nuclear",
-  "wine"
- ],
- "e4b_m4": {
-  "landmark x3": 0.952,
-  "block-oracle": 1.017,
-  "block-2stage": 1.015,
-  "entry-oracle": 1.194,
-  "entry-2stage": 1.113
- },
  "e4b_m4_kappa": 16.623,
- "e4b_m16": {
-  "landmark x3": 1.0,
-  "block-oracle": 1.08,
-  "block-2stage": 1.062,
-  "entry-oracle": 1.4,
-  "entry-2stage": 1.148
- },
  "e4b_m16_kappa": 4.156,
- "e4b_m64": {
-  "landmark x3": 0.911,
-  "block-oracle": 0.921,
-  "block-2stage": 0.924,
-  "entry-oracle": 1.399,
-  "entry-2stage": 1.143
- },
  "e4b_m64_kappa": 1.039,
- "e4b_m256": {
-  "landmark x3": 0.844,
-  "block-oracle": 0.989,
-  "block-2stage": 0.942,
-  "entry-oracle": 1.528,
-  "entry-2stage": 1.208
- },
  "e4b_m256_kappa": 0.26,
  "e5_Lstar": {
   "airfoil": {
